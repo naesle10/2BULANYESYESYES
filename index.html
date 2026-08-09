@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>untuk Emma 🩵</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Quicksand:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="blob blob1"></div>
+    <div class="blob blob2"></div>
+    <div class="blob blob3"></div>
+
+    <!-- ================= LOCK SCREEN ================= -->
+    <div id="lock">
+        <div class="lock-card glass">
+            <div class="lock-heart">🩵</div>
+            <h1>hai sayang</h1>
+            <p class="lock-sub">masukin passwordnya ya...</p>
+            <div class="dots" id="dots">
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div>
+            <div class="keypad" id="keypad">
+                <div class="key" data-k="1">1</div>
+                <div class="key" data-k="2">2</div>
+                <div class="key" data-k="3">3</div>
+                <div class="key" data-k="4">4</div>
+                <div class="key" data-k="5">5</div>
+                <div class="key" data-k="6">6</div>
+                <div class="key" data-k="7">7</div>
+                <div class="key" data-k="8">8</div>
+                <div class="key" data-k="9">9</div>
+                <div class="key ghost"></div>
+                <div class="key" data-k="0">0</div>
+                <div class="key" data-k="del">⌫</div>
+            </div>
+            <div class="lock-err" id="lockErr"></div>
+        </div>
+    </div>
+
+    <!-- ================= SITE ================= -->
+    <div id="site">
+
+        <!-- draggable lanyard -->
+        <div id="lanyard-rig">
+            <svg id="ropeSvg"></svg>
+            <div class="lanyard-card" id="lanyardCard">
+                <div class="clip"></div>
+                <div class="photo" id="lanyardPhoto">foto kalian</div>
+                <div class="name" id="lanyardName">E.</div>
+            </div>
+            <div id="lanyard-hint">HEHE</div>
+        </div>
+
+        <section id="hero">
+            <span class="eyebrow">for</span>
+            <h1 id="heroName">Emma</h1>
+            <p>apa yaa...</p>
+            <button class="btn" id="openLetterBtn"><span>pencet 🩵</span></button>
+        </section>
+
+        <section id="letter-wrap">
+            <div class="letter-panel glass" id="letterPanel">
+                <h2 class="letter-heading">UHH<span class="sub"></span></h2>
+                <div id="letterLines"></div>
+            </div>
+        </section>
+
+        <section id="spotify">
+            <h2>hmmm??? apa yaaa</h2>
+            <p class="tag">thinkin bout you...</p>
+            <div class="spotify-frame glass">
+                <iframe id="spotifyEmbed" style="border-radius:14px" src="" width="100%" height="152" frameborder="0"
+                    allowfullscreen=""
+                    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                    loading="lazy"></iframe>
+            </div>
+        </section>
+
+        <section id="counter">
+            <div class="lovesince script">loved you for</div>
+            <div class="lovesince-date" id="loveSinceDate"></div>
+
+            <!-- Wrapper Utama Counter (Box diperbesar) -->
+            <div class="counter-display-wrapper">
+                <!-- Container tempat bubble/hati muncul -->
+                <div class="hearts-area" id="heartsArea"></div>
+
+                <!-- Tombol ? di tengah-tengah antara tepi kiri & angka -->
+                <button class="btn-glass-question" id="surpriseBtn" title="Ada kejutan...">?</button>
+
+                <!-- Angka Utama (Tetap Persis di Tengah Layar) -->
+                <div class="num" id="dayCount">0<small>hari</small></div>
+            </div>
+
+            <div class="hms" id="hmsCount"></div>
+        </section>
+
+        <footer>i love you 🩵</footer>
+    </div>
+
+    <script src="script.js"></script>
+
+    <!-- ================= PHOTO MODAL ================= -->
+    <div id="photo-modal" class="photo-modal">
+        <div class="modal-backdrop" id="modalBackdrop"></div>
+        <div class="modal-content glass">
+            <div class="modal-frame">
+                <img id="modalImg" src="" alt="Photo detail">
+            </div>
+            <button class="btn modal-close-btn" id="modalCloseBtn">
+                <span>&larr; Back</span>
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
