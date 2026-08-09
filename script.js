@@ -182,7 +182,7 @@
         div.style.top = p.top + '%';
         div.style.setProperty('--rot', p.rot + 'deg');
         div.style.transform = `rotate(${p.rot}deg)`;
-        div.innerHTML = `<div class="tape"></div><div class="frame" id="pf${i}"></div><div class="cap">kita 🩵</div>`;
+        div.innerHTML = `<div class="tape"></div><div class="frame" id="pf${i}"></div><div class="cap">🩵</div>`;
         wrapSection.appendChild(div);
 
         const imgSrc = CONFIG.photos[i] || "";
