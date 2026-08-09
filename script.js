@@ -124,7 +124,7 @@
 
     /* ---------------- fill in names / photos ---------------- */
     document.getElementById('heroName').textContent = CONFIG.herName;
-    document.title = "untuk " + CONFIG.herName + " 🩵";
+    document.title = "for my baby";
 
     function imgOrPlaceholder(container, src, placeholderText) {
         const img = new Image();
